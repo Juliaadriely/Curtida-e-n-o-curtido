@@ -1,0 +1,13 @@
+#caixa {
+    background-color: #fffbff;
+    width: 500px;
+    margin: 100px auto; 
+    padding: 20px;      
+    text-align: center; 
+    border: 1px solid #cccc;
+}
+
+button{
+    padding: 15px 20px;
+    cursor: pointer;
+}
